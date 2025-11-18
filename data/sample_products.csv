@@ -1,0 +1,21 @@
+product_id,product_name,category,description,price
+1,Producto 1,Ropa,Descripción detallada del producto 1 en categoría Ropa,22.91
+2,Producto 2,Hogar,Descripción detallada del producto 2 en categoría Hogar,44.43
+3,Producto 3,Deportes,Descripción detallada del producto 3 en categoría Deportes,191.87
+4,Producto 4,Libros,Descripción detallada del producto 4 en categoría Libros,179.13
+5,Producto 5,Electrónicos,Descripción detallada del producto 5 en categoría Electrónicos,133.93
+6,Producto 6,Ropa,Descripción detallada del producto 6 en categoría Ropa,97.33
+7,Producto 7,Hogar,Descripción detallada del producto 7 en categoría Hogar,138.39
+8,Producto 8,Deportes,Descripción detallada del producto 8 en categoría Deportes,127.54
+9,Producto 9,Libros,Descripción detallada del producto 9 en categoría Libros,118.02
+10,Producto 10,Electrónicos,Descripción detallada del producto 10 en categoría Electrónicos,21.24
+11,Producto 11,Ropa,Descripción detallada del producto 11 en categoría Ropa,130.23
+12,Producto 12,Hogar,Descripción detallada del producto 12 en categoría Hogar,156.09
+13,Producto 13,Deportes,Descripción detallada del producto 13 en categoría Deportes,198.88
+14,Producto 14,Libros,Descripción detallada del producto 14 en categoría Libros,12.1
+15,Producto 15,Electrónicos,Descripción detallada del producto 15 en categoría Electrónicos,148.73
+16,Producto 16,Ropa,Descripción detallada del producto 16 en categoría Ropa,118.64
+17,Producto 17,Hogar,Descripción detallada del producto 17 en categoría Hogar,92.47
+18,Producto 18,Deportes,Descripción detallada del producto 18 en categoría Deportes,34.24
+19,Producto 19,Libros,Descripción detallada del producto 19 en categoría Libros,87.73
+20,Producto 20,Electrónicos,Descripción detallada del producto 20 en categoría Electrónicos,77.33
