@@ -346,7 +346,18 @@ async def get_user_recommendations(user_id: int, top_k: int = 5):
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
+# if __name__ == "__main__":
+#     logger.info("Iniciando ShopAI Recommendation Engine...")
+#     logger.info("API Docs: http://localhost:8000/docs")    
+#     uvicorn.run(app, host="0.0.0.0", port=8000)
+
 if __name__ == "__main__":
     logger.info("Iniciando ShopAI Recommendation Engine...")
-    logger.info("API Docs: http://localhost:8000/docs")    
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    
+    # Obtener puerto de variable de entorno (para Render/Railway)
+    port = int(os.getenv("PORT", 8000))
+    
+    logger.info(f"API Docs: http://0.0.0.0:{port}/docs")
+    logger.info("Sistema desplegado en la nube")
+    
+    uvicorn.run(app, host="0.0.0.0", port=port)
